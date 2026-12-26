@@ -1,0 +1,61 @@
+<!-- 1) თქვენი სიტყვებით ახსენით თუ რაში ვიყენებთ nav თეგს -->
+<!-- nav თეგი გამოიყენება ნავიგაციის ლინკის ჩასასმელად -->
+<!-- 2) თქვენი სიტყვებით ახსენით თუ რაში ვიყენებთ id ატრიბუტს ნავიგაციისას -->
+<!-- href-ს გადავცემთ იმ ელემენტის id-ს (წინ #-ით) რომელთანაც გვინდა რომ ჩაგვიყვანოს -->
+<!-- 3) შექმენით HTML გვერდი და დაამატეთ 3 ფოტო width და height ატრიბუტებით, პირველს მიუთითეთ მხოლოდ width, მეორეს მხოლოდ height, ხოლო მესამეს ორივე ერთად, და დააკვირდით პროპორციების ცვლილებას -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRilfPO8tc0p8lIt-ME9bB9RpUCNMOQQQpboK3ZVVb1iQ&s=10" alt="Messi" width="300">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO19V3-a3_GSgu1jpNKNYZ6jCLCZrRIFlBPCKx0DpzHA&s=10" alt="Neymar" height="200">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToENn5e-fPZCUaq6Fd1IrWWUGyWnEjGxeCu2du2cdbfQ&s=10" alt="Ronaldo" width="300" height="200">
+ </body>
+ </html>
+<!-- 4) შექმენით single-page HTML გვერდი 2 სექციით (Services და Gallery). საიტის თავში დაამატეთ ნავიგაციის ლინკები, რომლებიც შესაბამის სექციასთან ჩაგვიყვანს, ხოლო ბოლოში დაამატეთ ლინკი/ღილაკი, რომელიც გვერდის დასაწყისში დაგვაბრუნებს -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <nav id="navigation">
+<section id="services">
+    <h2>Services</h2>
+    <p>Three "GOATs" of football</p>
+<nav id="navigation">
+<section id="gallery">
+    <h2>Gallery</h2>
+    <p>3 photos of football players</p>
+ </body>
+ </html>
+<!-- 5) შექმენით single-page HTML გვერდი 3 სექციით (Intro, Specs, Contact), სათავეში ჩასვით ნავიგაციის ლინკები, ხოლო თითოეული სექციის ბოლოში - ზევით ასვლის ლინკი -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <nav id="navigation">
+        <section id="intro">
+            <h2>Intro</h2>
+            <p>These are the best players in the entire football history. They broke so many records, for example: most goals, most assists...</p>
+            <header id="top">
+    <section id="specs">
+        <h2>Specs</h2>
+        <p>HTML</p>
+        <header id="top">
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>nikoucha16@gmail.com</p>
+        <header id="top">
+ </body>
+ </html>
